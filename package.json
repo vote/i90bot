@@ -4,7 +4,7 @@
   "repository": "git@github.com:vote/i90bot.git",
   "private": true,
   "dependencies": {
-    "serverless": "^4.32.0"
+    "serverless": "^4.50.0"
   },
   "devDependencies": {
     "husky": "^8.0.3"
